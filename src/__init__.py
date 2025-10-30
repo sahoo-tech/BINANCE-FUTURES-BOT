@@ -1,0 +1,3 @@
+"""
+Binance Futures Bot package
+"""

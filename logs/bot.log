@@ -1,0 +1,186 @@
+2025-10-29 19:48:11 - BinanceBot - INFO - ORDER_PLACED: MARKET - BUY 0.001 BTCUSDT
+2025-10-29 20:00:09 - BinanceBot - INFO - Current price for BTCUSDT: 112226.0
+2025-10-29 20:00:09 - BinanceBot - INFO - ORDER_PLACED: LIMIT - BUY 0.001 BTCUSDT at 112000.0
+2025-10-29 20:03:18 - BinanceBot - INFO - ORDER_PLACED: STOP_LIMIT - BUY 0.001 BTCUSDT at 120000.0
+2025-10-29 20:06:37 - BinanceBot - INFO - ORDER_PLACED: LIMIT - SELL 0.001 BTCUSDT at 120000.0
+2025-10-29 20:06:38 - BinanceBot - INFO - ORDER_PLACED: STOP_LIMIT - SELL 0.001 BTCUSDT at 111888.0
+2025-10-29 20:06:38 - BinanceBot - INFO - OCO orders placed for BTCUSDT: TP=7724833221, SL=7724833734
+2025-10-29 20:27:33 - BinanceBot - ERROR - ORDER_FAILED: MARKET - BTCUSDT - Error: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-29 20:27:33 - BinanceBot - ERROR - TWAP interval 1 failed: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-29 20:27:34 - BinanceBot - ERROR - ORDER_FAILED: MARKET - BTCUSDT - Error: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-29 20:27:34 - BinanceBot - ERROR - TWAP interval 2 failed: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-29 20:27:34 - BinanceBot - INFO - TWAP completed for BTCUSDT: 0/2 orders executed
+
+2025-10-29 20:45:02 - BinanceBot - INFO - ORDER_PLACED: MARKET - BUY 0.5 BTCUSDT
+2025-10-29 20:45:03 - BinanceBot - ERROR - ORDER_FAILED: MARKET - BTCUSDT - Error: APIError(code=-2019): Margin is insufficient.
+2025-10-29 20:45:03 - BinanceBot - ERROR - TWAP interval 2 failed: APIError(code=-2019): Margin is insufficient.
+2025-10-29 20:45:03 - BinanceBot - INFO - TWAP completed for BTCUSDT: 1/2 orders executed
+2025-10-29 20:46:23 - BinanceBot - INFO - Application interrupted by user
+2025-10-29 20:47:44 - BinanceBot - INFO - Initialized Binance client (Testnet: True)
+2025-10-29 20:47:44 - BinanceBot - INFO - ============================================================
+2025-10-29 20:47:44 - BinanceBot - INFO - Binance Futures Trading Bot Started
+2025-10-29 20:47:44 - BinanceBot - INFO - Testnet Mode: True
+2025-10-29 20:47:44 - BinanceBot - INFO - ============================================================
+
+2025-10-29 21:14:38 - BinanceBot - INFO - ORDER_PLACED: LIMIT - BUY 0.01 BTCUSDT at 48000.0
+2025-10-29 21:14:38 - BinanceBot - ERROR - ORDER_FAILED: LIMIT - BTCUSDT - Error: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-29 21:14:38 - BinanceBot - ERROR - Failed to place grid order at $48444.444444444445: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-29 21:14:38 - BinanceBot - ERROR - ORDER_FAILED: LIMIT - BTCUSDT - Error: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-29 21:14:38 - BinanceBot - ERROR - Failed to place grid order at $48888.88888888889: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-29 21:14:39 - BinanceBot - ERROR - ORDER_FAILED: LIMIT - BTCUSDT - Error: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-29 21:14:39 - BinanceBot - ERROR - Failed to place grid order at $49333.333333333336: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-29 21:14:39 - BinanceBot - ERROR - ORDER_FAILED: LIMIT - BTCUSDT - Error: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-29 21:14:39 - BinanceBot - ERROR - Failed to place grid order at $49777.77777777778: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-29 21:14:39 - BinanceBot - ERROR - ORDER_FAILED: LIMIT - BTCUSDT - Error: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-29 21:14:39 - BinanceBot - ERROR - Failed to place grid order at $50222.22222222222: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-29 21:14:39 - BinanceBot - ERROR - ORDER_FAILED: LIMIT - BTCUSDT - Error: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-29 21:14:39 - BinanceBot - ERROR - Failed to place grid order at $50666.666666666664: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-29 21:14:39 - BinanceBot - ERROR - ORDER_FAILED: LIMIT - BTCUSDT - Error: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-29 21:14:39 - BinanceBot - ERROR - Failed to place grid order at $51111.11111111111: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-29 21:14:40 - BinanceBot - ERROR - ORDER_FAILED: LIMIT - BTCUSDT - Error: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-29 21:14:40 - BinanceBot - ERROR - Failed to place grid order at $51555.555555555555: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-29 21:14:40 - BinanceBot - INFO - ORDER_PLACED: LIMIT - BUY 0.01 BTCUSDT at 52000.0
+2025-10-29 21:14:40 - BinanceBot - INFO - Grid strategy deployed for BTCUSDT: 2 buys, 0 sells
+2025-10-29 22:19:16 - BinanceBot - WARNING - Could not fetch price: HTTPSConnectionPool(host='testnet.binancefuture.com', port=443): Max retries exceeded with url: /fapi/v1/ticker/price?symbol=BTCUSDT (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001E79C80F890>: Failed to resolve 'testnet.binancefuture.com' ([Errno 11001] getaddrinfo failed)"))
+2025-10-29 22:19:16 - BinanceBot - ERROR - TWAP interval 1 failed: HTTPSConnectionPool(host='testnet.binancefuture.com', port=443): Max retries exceeded with url: /fapi/v1/order?quantity=0.5&side=BUY&symbol=BTCUSDT&timestamp=1761756556842&type=MARKET&signature=db74dc10381b4f72b9620e03402491e20da1b5a27150b08be305a59bf8ea9f8d (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001E79C81CFD0>: Failed to resolve 'testnet.binancefuture.com' ([Errno 11001] getaddrinfo failed)"))
+2025-10-29 22:19:16 - BinanceBot - ERROR - TWAP interval 2 failed: HTTPSConnectionPool(host='testnet.binancefuture.com', port=443): Max retries exceeded with url: /fapi/v1/order?quantity=0.5&side=BUY&symbol=BTCUSDT&timestamp=1761756556859&type=MARKET&signature=c8f730e076cda85c2a3a25ce4a44432aeeae29153066ecd1006900a7cbc96720 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001E79C82C450>: Failed to resolve 'testnet.binancefuture.com' ([Errno 11001] getaddrinfo failed)"))
+2025-10-29 22:19:16 - BinanceBot - INFO - TWAP completed for BTCUSDT: 0/2 orders executed
+2025-10-29 22:22:24 - BinanceBot - WARNING - Could not fetch price: HTTPSConnectionPool(host='testnet.binancefuture.com', port=443): Max retries exceeded with url: /fapi/v1/ticker/price?symbol=BTCUSDT (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001E79C82E3D0>: Failed to resolve 'testnet.binancefuture.com' ([Errno 11001] getaddrinfo failed)"))
+2025-10-29 22:22:24 - BinanceBot - ERROR - TWAP interval 1 failed: HTTPSConnectionPool(host='testnet.binancefuture.com', port=443): Max retries exceeded with url: /fapi/v1/order?quantity=0.4&side=BUY&symbol=BTCUSDT&timestamp=1761756744284&type=MARKET&signature=d02c342d3316d5afe9a13b580d6c41cfeeb44694421107e149af789b054efaf0 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001E79C82F690>: Failed to resolve 'testnet.binancefuture.com' ([Errno 11001] getaddrinfo failed)"))
+2025-10-29 22:22:24 - BinanceBot - ERROR - TWAP interval 2 failed: HTTPSConnectionPool(host='testnet.binancefuture.com', port=443): Max retries exceeded with url: /fapi/v1/order?quantity=0.4&side=BUY&symbol=BTCUSDT&timestamp=1761756744291&type=MARKET&signature=900fd95384fc8b1ea49b6de86dd40e8df66c1b5a3cbc5f353e0169fbdd987aae (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001E79DB58A90>: Failed to resolve 'testnet.binancefuture.com' ([Errno 11001] getaddrinfo failed)"))
+2025-10-29 22:22:24 - BinanceBot - ERROR - TWAP interval 3 failed: HTTPSConnectionPool(host='testnet.binancefuture.com', port=443): Max retries exceeded with url: /fapi/v1/order?quantity=0.4&side=BUY&symbol=BTCUSDT&timestamp=1761756744296&type=MARKET&signature=e67dfe4c54d9507cea05d61d4d31fba1df78519f7435c578c41dfdc4cd790622 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001E79DB59E50>: Failed to resolve 'testnet.binancefuture.com' ([Errno 11001] getaddrinfo failed)"))
+2025-10-29 22:22:24 - BinanceBot - ERROR - TWAP interval 4 failed: HTTPSConnectionPool(host='testnet.binancefuture.com', port=443): Max retries exceeded with url: /fapi/v1/order?quantity=0.4&side=BUY&symbol=BTCUSDT&timestamp=1761756744305&type=MARKET&signature=ead49ec5bf4ac3106f03023cd4ab77ab559e772afe7271bd9d594d3b5107aee0 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001E79C82EA90>: Failed to resolve 'testnet.binancefuture.com' ([Errno 11001] getaddrinfo failed)"))
+2025-10-29 22:22:24 - BinanceBot - ERROR - TWAP interval 5 failed: HTTPSConnectionPool(host='testnet.binancefuture.com', port=443): Max retries exceeded with url: /fapi/v1/order?quantity=0.4&side=BUY&symbol=BTCUSDT&timestamp=1761756744308&type=MARKET&signature=7cec84d963a176bca216bd75a60daeacec8e31eb197f3bd8f2344af64980a469 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001E79C82E510>: Failed to resolve 'testnet.binancefuture.com' ([Errno 11001] getaddrinfo failed)"))
+2025-10-29 22:22:24 - BinanceBot - INFO - TWAP completed for BTCUSDT: 0/5 orders executed
+2025-10-30 12:19:44 - BinanceBot - INFO - Initialized Binance client (Testnet: True)
+2025-10-30 12:19:44 - BinanceBot - INFO - ============================================================
+2025-10-30 12:19:44 - BinanceBot - INFO - Binance Futures Trading Bot Started
+2025-10-30 12:19:44 - BinanceBot - INFO - Testnet Mode: True
+2025-10-30 12:19:44 - BinanceBot - INFO - ============================================================
+2025-10-30 12:21:00 - BinanceBot - INFO - Application interrupted by user
+2025-10-30 12:21:19 - BinanceBot - INFO - Initialized Binance client (Testnet: True)
+2025-10-30 12:21:19 - BinanceBot - INFO - ============================================================
+2025-10-30 12:21:19 - BinanceBot - INFO - Binance Futures Trading Bot Started
+2025-10-30 12:21:19 - BinanceBot - INFO - Testnet Mode: True
+2025-10-30 12:21:19 - BinanceBot - INFO - ============================================================
+2025-10-30 12:22:26 - BinanceBot - INFO - Current price for XTZUSDT: 0.586
+2025-10-30 12:22:26 - BinanceBot - ERROR - ORDER_FAILED: MARKET - XTZUSDT - Error: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-30 12:22:26 - BinanceBot - ERROR - Market order failed: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-30 12:22:56 - BinanceBot - INFO - Current price for XTZUSDT: 0.586
+2025-10-30 12:22:57 - BinanceBot - ERROR - ORDER_FAILED: MARKET - XTZUSDT - Error: APIError(code=-4164): Order's notional must be no smaller than 5 (unless you choose reduce only).
+2025-10-30 12:22:57 - BinanceBot - ERROR - Market order failed: APIError(code=-4164): Order's notional must be no smaller than 5 (unless you choose reduce only).
+2025-10-30 12:23:54 - BinanceBot - INFO - Current price for XTZUSDT: 0.586
+2025-10-30 12:23:54 - BinanceBot - ERROR - ORDER_FAILED: MARKET - XTZUSDT - Error: APIError(code=-2019): Margin is insufficient.
+2025-10-30 12:23:54 - BinanceBot - ERROR - Market order failed: APIError(code=-2019): Margin is insufficient.
+2025-10-30 12:24:38 - BinanceBot - INFO - Current price for XTZUSDT: 0.587
+2025-10-30 12:24:39 - BinanceBot - ERROR - ORDER_FAILED: MARKET - XTZUSDT - Error: APIError(code=-4164): Order's notional must be no smaller than 5 (unless you choose reduce only).
+2025-10-30 12:24:39 - BinanceBot - ERROR - Market order failed: APIError(code=-4164): Order's notional must be no smaller than 5 (unless you choose reduce only).
+2025-10-30 12:27:10 - BinanceBot - INFO - Application interrupted by user
+2025-10-30 12:27:14 - BinanceBot - INFO - Initialized Binance client (Testnet: True)
+2025-10-30 12:27:14 - BinanceBot - INFO - ============================================================
+2025-10-30 12:27:14 - BinanceBot - INFO - Binance Futures Trading Bot Started
+2025-10-30 12:27:14 - BinanceBot - INFO - Testnet Mode: True
+2025-10-30 12:27:14 - BinanceBot - INFO - ============================================================
+2025-10-30 12:28:07 - BinanceBot - INFO - Cancelled order 7724426144 for BTCUSDT
+2025-10-30 12:28:41 - BinanceBot - INFO - Current price for XTZUSDT: 0.586
+2025-10-30 12:28:41 - BinanceBot - ERROR - ORDER_FAILED: MARKET - XTZUSDT - Error: APIError(code=-2019): Margin is insufficient.
+2025-10-30 12:28:41 - BinanceBot - ERROR - Market order failed: APIError(code=-2019): Margin is insufficient.
+2025-10-30 12:35:47 - BinanceBot - INFO - Current price for XTZUSDT: 0.584
+2025-10-30 12:35:48 - BinanceBot - INFO - ORDER_PLACED: MARKET - BUY 11.0 XTZUSDT
+2025-10-30 12:36:59 - BinanceBot - INFO - Current price for XTZUSDT: 0.584
+2025-10-30 12:36:59 - BinanceBot - INFO - ORDER_PLACED: LIMIT - BUY 15.0 XTZUSDT at 0.58
+2025-10-30 12:38:54 - BinanceBot - ERROR - ORDER_FAILED: STOP_LIMIT - XTZUSDT - Error: APIError(code=-4183): Limit price can't be higher than 0.608
+2025-10-30 12:38:54 - BinanceBot - ERROR - Stop-limit order failed: APIError(code=-4183): Limit price can't be higher than 0.608
+2025-10-30 12:40:21 - BinanceBot - ERROR - ORDER_FAILED: STOP_LIMIT - XTZUSDT - Error: APIError(code=-2021): Order would immediately trigger.
+2025-10-30 12:40:21 - BinanceBot - ERROR - Stop-limit order failed: APIError(code=-2021): Order would immediately trigger.
+2025-10-30 13:02:37 - BinanceBot - ERROR - ORDER_FAILED: STOP_LIMIT - XTZUSDT - Error: APIError(code=-2021): Order would immediately trigger.
+2025-10-30 13:02:37 - BinanceBot - ERROR - Stop-limit order failed: APIError(code=-2021): Order would immediately trigger.
+2025-10-30 13:09:05 - BinanceBot - INFO - ORDER_PLACED: STOP_LIMIT - BUY 100.0 XTZUSDT at 1.57
+2025-10-30 13:10:57 - BinanceBot - INFO - ORDER_PLACED: LIMIT - SELL 100.0 XTZUSDT at 1.7
+2025-10-30 13:10:57 - BinanceBot - ERROR - ORDER_FAILED: STOP_LIMIT - XTZUSDT - Error: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-30 13:10:57 - BinanceBot - ERROR - Stop loss order failed: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-30 13:10:57 - BinanceBot - INFO - Cancelled order 144278892 for XTZUSDT
+2025-10-30 13:14:47 - BinanceBot - INFO - ORDER_PLACED: LIMIT - SELL 100.0 XTZUSDT at 1.48
+2025-10-30 13:14:48 - BinanceBot - ERROR - ORDER_FAILED: STOP_LIMIT - XTZUSDT - Error: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-30 13:14:48 - BinanceBot - ERROR - Stop loss order failed: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-30 13:14:48 - BinanceBot - INFO - Cancelled order 144280971 for XTZUSDT
+2025-10-30 13:15:46 - BinanceBot - INFO - ORDER_PLACED: LIMIT - SELL 100.0 XTZUSDT at 1.48
+2025-10-30 13:15:47 - BinanceBot - ERROR - ORDER_FAILED: STOP_LIMIT - XTZUSDT - Error: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-30 13:15:47 - BinanceBot - ERROR - Stop loss order failed: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-30 13:15:47 - BinanceBot - INFO - Cancelled order 144281475 for XTZUSDT
+2025-10-30 13:16:22 - BinanceBot - INFO - ORDER_PLACED: LIMIT - SELL 100.0 XTZUSDT at 1.48
+2025-10-30 13:16:23 - BinanceBot - ERROR - ORDER_FAILED: STOP_LIMIT - XTZUSDT - Error: APIError(code=-2021): Order would immediately trigger.
+2025-10-30 13:16:23 - BinanceBot - ERROR - Stop loss order failed: APIError(code=-2021): Order would immediately trigger.
+2025-10-30 13:16:23 - BinanceBot - INFO - Cancelled order 144281517 for XTZUSDT
+2025-10-30 13:17:56 - BinanceBot - INFO - Application interrupted by user
+2025-10-30 13:18:09 - BinanceBot - INFO - Initialized Binance client (Testnet: True)
+2025-10-30 13:18:10 - BinanceBot - INFO - ============================================================
+2025-10-30 13:18:10 - BinanceBot - INFO - Binance Futures Trading Bot Started
+2025-10-30 13:18:10 - BinanceBot - INFO - Testnet Mode: True
+2025-10-30 13:18:10 - BinanceBot - INFO - ============================================================
+2025-10-30 13:18:55 - BinanceBot - INFO - ORDER_PLACED: LIMIT - SELL 100.0 XTZUSDT at 1.48
+2025-10-30 13:18:56 - BinanceBot - ERROR - ORDER_FAILED: STOP_LIMIT - XTZUSDT - Error: APIError(code=-2021): Order would immediately trigger.
+2025-10-30 13:18:56 - BinanceBot - ERROR - Stop loss order failed: APIError(code=-2021): Order would immediately trigger.
+2025-10-30 13:18:57 - BinanceBot - INFO - Cancelled order 144283003 for XTZUSDT
+2025-10-30 13:21:56 - BinanceBot - INFO - ORDER_PLACED: LIMIT - SELL 100.0 XTZUSDT at 61.0
+2025-10-30 13:21:57 - BinanceBot - ERROR - ORDER_FAILED: STOP_LIMIT - XTZUSDT - Error: APIError(code=-2021): Order would immediately trigger.
+2025-10-30 13:21:57 - BinanceBot - ERROR - Stop loss order failed: APIError(code=-2021): Order would immediately trigger.
+2025-10-30 13:21:57 - BinanceBot - INFO - Cancelled order 144284634 for XTZUSDT
+2025-10-30 13:27:43 - BinanceBot - INFO - Application interrupted by user
+2025-10-30 13:29:48 - BinanceBot - INFO - Initialized Binance client (Testnet: True)
+2025-10-30 13:29:48 - BinanceBot - INFO - ============================================================
+2025-10-30 13:29:48 - BinanceBot - INFO - Binance Futures Trading Bot Started
+2025-10-30 13:29:48 - BinanceBot - INFO - Testnet Mode: True
+2025-10-30 13:29:48 - BinanceBot - INFO - ============================================================
+2025-10-30 13:31:12 - BinanceBot - INFO - Application interrupted by user
+2025-10-30 13:31:22 - BinanceBot - INFO - Initialized Binance client (Testnet: True)
+2025-10-30 13:31:22 - BinanceBot - INFO - ============================================================
+2025-10-30 13:31:22 - BinanceBot - INFO - Binance Futures Trading Bot Started
+2025-10-30 13:31:22 - BinanceBot - INFO - Testnet Mode: True
+2025-10-30 13:31:22 - BinanceBot - INFO - ============================================================
+2025-10-30 13:31:52 - BinanceBot - INFO - ORDER_PLACED: LIMIT - SELL 100.0 XTZUSDT at 0.61
+2025-10-30 13:31:53 - BinanceBot - INFO - ORDER_PLACED: STOP_LIMIT - SELL 100.0 XTZUSDT at 0.554
+2025-10-30 13:31:53 - BinanceBot - INFO - OCO orders placed for XTZUSDT: TP=144290258, SL=144290259
+2025-10-30 13:34:14 - BinanceBot - INFO - ORDER_PLACED: MARKET - BUY 250.0 XTZUSDT
+2025-10-30 13:34:45 - BinanceBot - INFO - ORDER_PLACED: MARKET - BUY 250.0 XTZUSDT
+2025-10-30 13:35:15 - BinanceBot - INFO - ORDER_PLACED: MARKET - BUY 250.0 XTZUSDT
+2025-10-30 13:35:46 - BinanceBot - INFO - ORDER_PLACED: MARKET - BUY 250.0 XTZUSDT
+2025-10-30 13:36:16 - BinanceBot - INFO - ORDER_PLACED: MARKET - BUY 250.0 XTZUSDT
+2025-10-30 13:36:46 - BinanceBot - INFO - ORDER_PLACED: MARKET - BUY 250.0 XTZUSDT
+2025-10-30 13:37:17 - BinanceBot - INFO - ORDER_PLACED: MARKET - BUY 250.0 XTZUSDT
+2025-10-30 13:37:47 - BinanceBot - INFO - ORDER_PLACED: MARKET - BUY 250.0 XTZUSDT
+2025-10-30 13:38:18 - BinanceBot - INFO - ORDER_PLACED: MARKET - BUY 250.0 XTZUSDT
+2025-10-30 13:38:48 - BinanceBot - INFO - ORDER_PLACED: MARKET - BUY 250.0 XTZUSDT
+2025-10-30 13:39:19 - BinanceBot - INFO - ORDER_PLACED: MARKET - BUY 250.0 XTZUSDT
+2025-10-30 13:39:49 - BinanceBot - INFO - ORDER_PLACED: MARKET - BUY 250.0 XTZUSDT
+2025-10-30 13:40:19 - BinanceBot - INFO - ORDER_PLACED: MARKET - BUY 250.0 XTZUSDT
+2025-10-30 13:40:50 - BinanceBot - INFO - ORDER_PLACED: MARKET - BUY 250.0 XTZUSDT
+2025-10-30 13:41:20 - BinanceBot - INFO - ORDER_PLACED: MARKET - BUY 250.0 XTZUSDT
+2025-10-30 13:41:51 - BinanceBot - INFO - ORDER_PLACED: MARKET - BUY 250.0 XTZUSDT
+2025-10-30 13:42:21 - BinanceBot - INFO - ORDER_PLACED: MARKET - BUY 250.0 XTZUSDT
+2025-10-30 13:42:52 - BinanceBot - INFO - ORDER_PLACED: MARKET - BUY 250.0 XTZUSDT
+2025-10-30 13:43:22 - BinanceBot - INFO - ORDER_PLACED: MARKET - BUY 250.0 XTZUSDT
+2025-10-30 13:43:53 - BinanceBot - INFO - ORDER_PLACED: MARKET - BUY 250.0 XTZUSDT
+2025-10-30 13:43:53 - BinanceBot - INFO - TWAP completed for XTZUSDT: 20/20 orders executed
+2025-10-30 13:55:27 - BinanceBot - INFO - ORDER_PLACED: LIMIT - BUY 100.0 XTZUSDT at 0.58
+2025-10-30 13:55:27 - BinanceBot - INFO - ORDER_PLACED: LIMIT - SELL 100.0 XTZUSDT at 0.608
+2025-10-30 13:55:28 - BinanceBot - INFO - ORDER_PLACED: LIMIT - SELL 100.0 XTZUSDT at 0.636
+2025-10-30 13:55:28 - BinanceBot - ERROR - ORDER_FAILED: LIMIT - XTZUSDT - Error: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-30 13:55:28 - BinanceBot - ERROR - Failed to place grid order at $0.6639999999999999: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-30 13:55:28 - BinanceBot - INFO - ORDER_PLACED: LIMIT - SELL 100.0 XTZUSDT at 0.692
+2025-10-30 13:55:29 - BinanceBot - INFO - ORDER_PLACED: LIMIT - SELL 100.0 XTZUSDT at 0.72
+2025-10-30 13:55:29 - BinanceBot - INFO - ORDER_PLACED: LIMIT - SELL 100.0 XTZUSDT at 0.748
+2025-10-30 13:55:30 - BinanceBot - INFO - ORDER_PLACED: LIMIT - SELL 100.0 XTZUSDT at 0.776
+2025-10-30 13:55:31 - BinanceBot - INFO - ORDER_PLACED: LIMIT - SELL 100.0 XTZUSDT at 0.804
+2025-10-30 13:55:31 - BinanceBot - ERROR - ORDER_FAILED: LIMIT - XTZUSDT - Error: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-30 13:55:31 - BinanceBot - ERROR - Failed to place grid order at $0.8320000000000001: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-10-30 13:55:32 - BinanceBot - INFO - ORDER_PLACED: LIMIT - SELL 100.0 XTZUSDT at 0.86
+2025-10-30 13:55:32 - BinanceBot - INFO - Grid strategy deployed for XTZUSDT: 1 buys, 8 sells
+2025-10-30 16:10:38 - BinanceBot - INFO - ORDER_PLACED: STOP_LIMIT - BUY 100.0 XTZUSDT at 1.72
+2025-10-30 16:38:46 - BinanceBot - INFO - Application interrupted by user
+2025-10-30 16:38:52 - BinanceBot - INFO - Initialized Binance client (Testnet: True)
+2025-10-30 16:38:52 - BinanceBot - INFO - ============================================================
+2025-10-30 16:38:52 - BinanceBot - INFO - Binance Futures Trading Bot Started
+2025-10-30 16:38:52 - BinanceBot - INFO - Testnet Mode: True
+2025-10-30 16:38:52 - BinanceBot - INFO - ============================================================
+2025-10-30 16:39:01 - BinanceBot - INFO - Application interrupted by user
